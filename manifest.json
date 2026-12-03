@@ -1,0 +1,23 @@
+{
+  "name": "OBVERSE",
+  "short_name": "OBVERSE",
+  "description": "One account for dollars and euros, a metal card, and yield on every balance. A fintech concept in live 3D.",
+  "start_url": "/obverse/",
+  "display": "standalone",
+  "background_color": "#F2EFE8",
+  "theme_color": "#F2EFE8",
+  "icons": [
+    {
+      "src": "/obverse/obverse/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/obverse/obverse/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

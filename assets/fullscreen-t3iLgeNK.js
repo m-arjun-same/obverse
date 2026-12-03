@@ -1,0 +1,4 @@
+import{$ as e,C as t,U as n,Xt as r,Yt as i,a}from"./three.core-zelGVD5N.js";var o=`
+  varying vec2 vUv;
+  void main() { vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }
+`,s=class{constructor(){this.camera=new e(-1,1,1,-1,0,1);let r=new a;r.setAttribute(`position`,new t([-1,-1,0,3,-1,0,-1,3,0],3)),r.setAttribute(`uv`,new t([0,0,2,0,0,2],2)),this.mesh=new n(r),this.mesh.frustumCulled=!1,this.scene=new i,this.scene.add(this.mesh)}render(e,t,n,r=!0){this.mesh.material=t,e.setRenderTarget(n);let i=e.autoClear;e.autoClear=r,e.render(this.scene,this.camera),e.autoClear=i}dispose(){this.mesh.geometry.dispose()}};function c(e,t,n={}){return new r({uniforms:t,vertexShader:o,fragmentShader:e,depthTest:!1,depthWrite:!1,...n})}export{c as n,s as t};
